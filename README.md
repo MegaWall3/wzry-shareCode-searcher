@@ -1,11 +1,13 @@
 # 【灵宝市集/燃灯寄梦】王者荣耀分享口令大搜魂术
 
+- 自动搜索王者营地论坛中的“灵宝市集”或“燃灯寄梦”分享口令的脚本工具
+  > 支持河灯/小蛇糕/小马糕/小羊糕
+
 ⭐️ 如果你觉得本项目有用，请务必在右上角点一个 star 小星星，支持作者！这将激励我持续优化并开发更多福利工具。
 
-## 项目简介
-> 自动搜索王者营地论坛中的“灵宝市集”或“燃灯寄梦”分享口令的脚本工具
 
 ## 匹配口令示例
+
 - 王者荣耀送限时点券【高级河灯苍穹之光7FFVNS】今天我是高级河灯，点亮可获得35限时点券，复制口令传递心愿吧!
 - 王者荣耀十周年送限时点券，燃灯寄梦最高得2000！【高级河灯镜69S9WY】我是高级河灯，点亮可获得80限时点券，复制口令领！
 - 王者荣耀【心灵骇客YRSI5G】我的小蛇糕今天654块，复制链接来我的市集出售，蛇年上分大吉！
@@ -13,29 +15,36 @@
 
 ## 环境配置
 
-- 前往 Python 官网下载 Python运行环境（版本要求: 3.8+）
-- Windows 版官网下载地址: https://www.python.org/downloads/windows/
+- 前往 Python 官网下载运行环境（版本要求: 3.8+）
+- Windows 版官网下载地址: [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
 - 安装时确保勾选 “Add Python to PATH” 将 Python 添加到系统环境变量。
 
 ### 安装依赖
+
 在项目文件夹路径中输入 cmd 并回车，在当前路径下打开命令提示符，然后执行以下命令。
+
 ```bash
-pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
-pip install aiohttp playwright
+pip install aiohttp playwright -i https://pypi.tuna.tsinghua.edu.cn/simple
 playwright install
 ```
 
 ### 运行脚本
+
 ```bash
 python 王者营地大搜魂术.py
 ```
+
 > 每次运行脚本都会自动弹出浏览器扫码登录页面，需用王者营地App扫码登录，登录成功后脚本才能正常抓取和处理活动数据。
 
 ## 开源协议
+
 本项目采用 MIT License 开源协议。
 你可以：
+
 - 自由使用、修改、商用、再分发本项目代码
 - 无需授权即可二次开发，必需保留本仓库的版权声明
 
 ## 注意事项
+
 - 本工具仅供学习，任何盈利性活动或非法用途所产生的一切后果由使用者自行承担，作者不对任何滥用行为负责。
+

@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 # ⭐️ 项目主页：https://github.com/MegaWall3/wzry-sharecode-searcher
 # ⭐️ 如果你觉得本项目有用，请点击访问项目主页在右上角点上一个star，支持作者！
 
-regex = re.compile(r"王者荣耀[^'&/\\\s]*?【[^']+?】[^'!！&/\\\s]+?[!！]") # 多类型匹配规则
+regex = re.compile(r"王者荣耀[^'&/\\\s]*?【[^']+?】[^'!！&/\\\s]+?[!！]") # 匹配多种口令
 
 async def fetch_recently(session):
     state = {'last_id': 0, 'failure_count': 0}  # 引用传递可变对象
@@ -43,7 +43,7 @@ async def fetch_detail(session, post_id, state):
                 state['last_id'] = max(post_id, state['last_id'])
                 if target := regex.findall(str(result)):
                     print(f'\r{datetime.fromtimestamp(result['dtReleaseTime']//1000).strftime('%Y-%m-%d %H:%M:%S')} {colored(target[0])}')
-            state['failure_count'] = 0
+            state['failure_count'] = 0 # 清零失败计数器
         else:
             state['failure_count'] += 1
 
